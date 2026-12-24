@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "snail-behavior-tracking"
+version = "0.1.0"
+description = "Video tracking and behavior analysis for freshwater snails"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24",
+  "opencv-python>=4.8",
+  "matplotlib>=3.7",
+  "pandas>=2.0",
+]
+
+[project.scripts]
+snailtrack = "cli:main"
+
+[tool.setuptools]
+py-modules = ["analyzer", "cli", "config", "tracker", "visualizer"]
+packages = ["db"]
